@@ -1,0 +1,667 @@
+/* Palet Warna Profesional:
+   - Primer (Dominan/Header): #2C3E50 (Dark Blue/Charcoal)
+   - Aksen Utama (Tombol/Highlight): #3498DB (Soft Blue) atau #27AE60 (Emerald Green)
+     Mari kita coba kombinasi Blue dan Green yang lebih muted.
+     #0A6C4A (Dark Forest Green) sebagai accent.
+   - Background Konten: #FFFFFF (White)
+   - Teks: #34495E (Dark Grayish Blue) atau #2C3E50
+   - Border/Garis: #ECF0F1 (Light Gray) atau #BDC3C7 (Medium Light Gray)
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* SANGAT PENTING: Terapkan box-sizing ke semua elemen */
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background: url('rumah.jpg') center center / cover no-repeat fixed;
+  background-size: cover;
+  color: #34495E; /* Teks default abu-abu gelap */
+  line-height: 1.6;
+  padding-top: 100px; /* Jarak dari header fixed */
+  overflow-x: hidden; /* Sembunyikan scrollbar horizontal di body secara default */
+}
+
+/* --- KODE HEADER YANG DIPERBARUI --- */
+header {
+  background: linear-gradient(to bottom, #34495e, #2c3e50);
+  color: white;
+  padding: 5px 20px; /* Diubah dari 15px menjadi 5px */
+  text-align: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-bottom: 1px solid #1a252f;
+}
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1400px;
+    padding: 0 20px;
+}
+
+.header-content .logo-left,
+.header-content .logo-right {
+    flex-shrink: 0; /* Nilai yang benar adalah tanpa "px" */
+    position: relative;
+}
+
+/* Untuk logo di sebelah KIRI (Logo Sumatera Barat) */
+/* Untuk logo di sebelah KIRI (Logo Sumatera Barat) */
+.header-content .logo-left img {
+    height: 65px; /* Ukuran baru yang lebih seimbang */
+    width: auto;
+    vertical-align: middle;
+}
+
+/* Untuk logo di sebelah KANAN (Logo Wo In) */
+.header-content .logo-right img {
+    height: 65px; /* <- Ukuran yang lebih pas dan seimbang */
+    width: auto;
+    position: absolute;   /* Mengeluarkan logo dari alur layout */
+    top: 50%;             /* Posisikan 50% dari atas kontainer */
+    right: 0;             /* Posisikan di paling kanan kontainer */
+    transform: translateY(-50%);
+}
+
+header h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.8em;
+  margin: 0 20px;
+  color: white;
+  flex-grow: 1;
+  text-align: center;
+  min-width: 0;
+  font-weight: 600;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+nav {
+  margin-top: 0px; /* Diubah dari 15px menjadi 10px */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 1400px;
+  width: 100%;
+}
+
+nav a {
+  font-family: 'Open Sans', sans-serif;
+  color: #f0f0f0;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 16px;
+  margin-top: 5px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  white-space: nowrap;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Gaya untuk link aktif (PENTING!) */
+nav a.active {
+    background-color: #3498DB; /* Warna biru cerah untuk menandai halaman aktif */
+    color: #ffffff;
+    font-weight: 700;
+}
+/* --- AKHIR DARI KODE HEADER YANG DIPERBARUI --- */
+
+
+main {
+  width: fit-content;
+  max-width: none;
+  min-width: 1300px; /* bisa disesuaikan sesuai tabel */
+  margin: 40px auto;
+  padding: 0;
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.content-wrapper {
+  width: 100%;
+  padding: 30px;
+  overflow-x: unset; /* Hapus scroll horizontal */
+}
+
+footer {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #34495E; /* Dark Grayish Blue untuk footer */
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+.highlight {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  margin-top: 30px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.highlight div {
+  flex: 1;
+  min-width: 280px;
+  padding: 20px;
+  background-color: #ECF0F1; /* Light Gray untuk highlight box */
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08); /* Bayangan lebih lembut */
+}
+
+.highlight div h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.5em;
+  color: #2C3E50; /* Dark Blue untuk judul highlight */
+}
+
+.highlight div p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.1em;
+  margin-top: 10px;
+  color: #34495E;
+}
+
+article {
+  background-color: #F8F9FA; /* Sangat terang, hampir putih */
+  padding: 20px;
+  margin-bottom: 20px;
+  border-left: 5px solid #27AE60; /* Hijau Emerald untuk border kiri artikel */
+  border-radius: 5px;
+}
+
+article h2 {
+  font-family: 'Montserrat', sans-serif;
+  color: #2C3E50; /* Dark Blue untuk judul artikel */
+  margin-bottom: 10px;
+}
+
+.galeri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.galeri img {
+  width: 300px;
+  height: auto;
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05); /* Bayangan sangat lembut */
+  transition: transform 0.3s ease;
+}
+
+.galeri img:hover {
+  transform: scale(1.03);
+}
+
+.harga {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.2em;
+    font-weight: 700;
+    color: #0A6C4A; /* Dark Forest Green untuk harga */
+    margin-bottom: 15px;
+    display: block;
+}
+
+.destination-card .harga-card {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0A6C4A; /* Dark Forest Green untuk harga di card */
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Form Styling */
+form {
+  font-family: 'Open Sans', sans-serif;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #F8F9FA; /* Light gray untuk background form */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form label {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.1em;
+  text-align: left;
+  font-weight: bold;
+  color: #34495E; /* Warna label form */
+}
+
+form select,
+form input[type="text"],
+form input[type="number"],
+form input[type="email"],
+form input[type="password"],
+form textarea {
+  font-family: 'Open Sans', sans-serif;
+  width: 100%;
+  padding: 10px;
+  font-size: 1em;
+  border: 1px solid #BDC3C7; /* Medium Light Gray untuk border input */
+  border-radius: 5px;
+}
+
+form input[type="text"]:focus,
+form input[type="number"]:focus,
+form input[type="email"]:focus,
+form input[type="password"]:focus,
+form select:focus,
+form textarea:focus {
+  border-color: #3498DB; /* Soft Blue saat fokus */
+  outline: none;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.4); /* Bayangan biru saat fokus */
+}
+
+.cta-button {
+  font-family: 'Montserrat', sans-serif;
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 32px;
+  font-size: 1.2em;
+  font-weight: bold;
+  background: linear-gradient(135deg, #27AE60, #0A6C4A); /* Emerald Green ke Dark Forest Green */
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.cta-button:hover {
+  background: linear-gradient(135deg, #0A6C4A, #27AE60);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+form button {
+  font-family: 'Montserrat', sans-serif;
+  margin-top: 20px;
+  padding: 12px 30px;
+  background-color: #27AE60; /* Emerald Green */
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 1.2em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #0A6C4A; /* Dark Forest Green saat hover */
+}
+
+.contact-form {
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    /* Media Query untuk Header dengan Logo */
+    .header-content {
+        flex-wrap: wrap; /* Izinkan konten header pecah baris */
+        justify-content: center; /* Pusatkan item saat pecah baris */
+        padding: 10px;
+        max-width: 100%; /* Full width di mobile */
+    }
+    .header-content img {
+        height: 40px; /* Logo lebih kecil di mobile */
+    }
+    header h1 {
+        font-size: 1.5em; /* Judul lebih kecil di mobile */
+        width: 100%; /* Judul mengambil seluruh lebar */
+        margin-top: 10px; /* Jarak dari logo jika pecah baris */
+    }
+    .header-content .logo-left,
+    .header-content .logo-right {
+        margin: 0 5px; /* Jarak antar logo di mobile */
+    }
+
+    /* Media Query untuk Navigasi Umum */
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px; /* Kurangi gap untuk mobile */
+        max-width: 100%; /* Full width di mobile */
+    }
+
+    /* Media Query untuk Main Container di Mobile */
+    main {
+        width: 99%; /* Hampir full width di mobile */
+        margin: 20px auto; /* Margin lebih kecil di mobile */
+    }
+
+    /* Media Query untuk Galeri */
+    .galeri {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Media Query untuk Ukuran Font Hero Section */
+    .hero h2 {
+        font-size: 2.2em;
+    }
+    .hero p {
+        font-size: 1em;
+    }
+    .hero .cta-button {
+        padding: 15px 30px;
+        font-size: 1.1em;
+    }
+
+    /* Media Query untuk Section Umum */
+    .about-section h2, .featured-destinations h2 {
+        font-size: 2em;
+    }
+
+    /* Media Query untuk Grid Destinasi Unggulan */
+    .featured-destinations .galeri {
+        grid-template-columns: 1fr; /* Satu kolom di layar kecil */
+    }
+
+    /* Media Query untuk Highlight Section */
+    .highlight div {
+        width: 90%;
+        min-width: unset;
+    }
+}
+
+.notif-sukses {
+      max-width: 500px;
+      margin: 150px auto;
+      background-color: #d4edda;
+      color: #155724;
+      border: 1px solid #c3e6cb;
+      padding: 20px;
+      text-align: center;
+      border-radius: 10px;
+      font-size: 1.3em;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      animation: fadeIn 1s ease-out;
+    }
+
+    .notif-error {
+      max-width: 500px;
+      margin: 20px auto;
+      background-color: #f8d7da;
+      color: #721c24;
+      border: 1px solid #f5c6cb;
+      padding: 20px;
+      text-align: center;
+      border-radius: 10px;
+      font-size: 1.1em;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Styling untuk notifikasi message */
+    .notif-message {
+        max-width: 600px;
+        margin: 20px auto;
+        padding: 15px;
+        text-align: center;
+        border-radius: 8px;
+        font-size: 1.1em;
+        font-weight: 600;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .notif-message.success {
+        background-color: #d4edda;
+        color: #155724;
+        border: 1px solid #c3e6cb;
+    }
+
+    .notif-message.error {
+        background-color: #f8d7da;
+        color: #721c24;
+        border: 1px solid #f5c6cb;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+/* --- BAGIAN CSS TABEL UNTUK admin_bookings.php --- */
+/* Dipindahkan ke luar media query dan diperbaiki */
+table {
+    width: 100%; /* Tabel akan mengisi 100% dari content-wrapper */
+    border-collapse: collapse; /* Penting agar border sel menyatu */
+    margin-top: 20px;
+    font-size: 0.9em;
+    min-width: 1300px; /* Diperlebar dari 1100px ke 1300px untuk memberikan ruang lebih */
+    /* Sesuaikan nilai ini tergantung kebutuhan data tabel */
+    width: 100%;
+  min-width: unset;
+}
+
+th, td {
+    border: 1px solid #BDC3C7; /* Border yang jelas untuk setiap sel */
+    padding: 12px; /* Diperlebar dari 10px ke 12px untuk kenyamanan */
+    text-align: left;
+    vertical-align: top;
+    background-color: transparent; /* Pastikan sel transparan agar background tr terlihat */
+    white-space: normal; /* SANGAT PENTING: Biarkan teks pecah baris (WRAP) */
+}
+
+th {
+    background-color: #ECF0F1; /* Warna latar belakang header kolom */
+    color: #2C3E50; /* Warna teks header kolom */
+    font-weight: 600;
+    font-size: 0.95em; /* Sedikit lebih besar untuk header */
+}
+
+/* Background zebra striping */
+tbody tr:nth-child(even) { background-color: #F8F9FA; }
+tbody tr:nth-child(odd) { background-color: #FFFFFF; }
+
+
+/* Mengatur border-radius dan menghilangkan border pada tepi terluar tabel */
+/* Ini adalah bagian yang paling kompleks untuk membuat tabel menyatu dengan main container */
+
+/* Header top-left corner */
+thead th:first-child {
+    border-top-left-radius: 15px;
+    border-top: 0; /* Hapus border atas untuk sudut */
+    border-left: 0; /* Hapus border kiri untuk sudut */
+}
+
+/* Header top-right corner */
+thead th:last-child {
+    border-top-right-radius: 15px;
+    border-top: 0; /* Hapus border atas untuk sudut */
+    border-right: 0; /* Hapus border kanan untuk sudut */
+}
+
+/* Body bottom-left corner */
+tbody tr:last-child td:first-child {
+    border-bottom-left-radius: 15px;
+    border-left: 0; /* Hapus border kiri untuk sudut */
+    border-bottom: 0; /* Hapus border bawah untuk sudut */
+}
+
+/* Body bottom-right corner */
+tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 15px;
+    border-right: 0; /* Hapus border kanan untuk sudut */
+    border-bottom: 0; /* Hapus border bawah untuk sudut */
+}
+
+/* Pastikan border internal terlihat */
+/* Menghilangkan border luar tabel secara keseluruhan */
+table {
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+}
+/* Memastikan border internal tetap ada */
+th, td {
+    border: 1px solid #BDC3C7; /* Border default untuk sel */
+}
+
+/* Aturan tambahan untuk menyelaraskan border agar tidak ada border ganda atau yang hilang di pertemuan sel */
+/* Ini memastikan border hanya ada di tengah antar sel dan tidak di tepi luar tabel */
+th:first-child, td:first-child { border-left: 0; } /* Hapus border kiri sel pertama */
+th:last-child, td:last-child { border-right: 0; } /* Hapus border kanan sel terakhir */
+thead tr:first-child th { border-top: 0; } /* Hapus border atas baris header pertama */
+tbody tr:first-child td { border-top: 0; } /* Hapus border atas baris pertama body */
+tbody tr:last-child td { border-bottom: 0; } /* Hapus border bawah baris body terakhir */
+
+/* Styling untuk aksi-aksi di dalam tabel (tombol update/hapus) */
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* Diperlebar untuk spacing yang lebih baik */
+    min-width: 120px; /* Minimum width untuk kolom aksi */
+}
+.action-button {
+    padding: 6px 12px; /* Diperlebar padding */
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease;
+    white-space: nowrap; /* Tombol tidak pecah baris */
+    text-decoration: none; /* Untuk link yang dibuat seperti tombol */
+    display: inline-block;
+    text-align: center;
+}
+.action-button.view {
+    background-color: #3498DB; /* Soft Blue */
+    color: white;
+}
+.action-button.view:hover {
+    background-color: #2980B9; /* Soft Blue lebih gelap */
+}
+.action-button.delete {
+    background-color: #E74C3C; /* Merah */
+    color: white;
+}
+.action-button.delete:hover {
+    background-color: #C0392B; /* Merah lebih gelap */
+}
+select.status-select {
+    padding: 6px; /* Sedikit diperlebar */
+    border-radius: 5px;
+    border: 1px solid #BDC3C7;
+    font-size: 0.9em;
+    min-width: 100px; /* Minimum width untuk select */
+}
+button.status-update-btn {
+    background-color: #27AE60; /* Emerald Green */
+    color: white;
+    padding: 6px 12px; /* Diperlebar padding */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 5px;
+    transition: background-color 0.3s ease;
+    font-size: 0.9em;
+}
+button.status-update-btn:hover {
+    background-color: #0A6C4A; /* Dark Forest Green */
+}
+td.status-cell {
+    white-space: nowrap; /* Penting: agar select dan button tetap di satu baris */
+    min-width: 180px; /* Minimum width untuk sel status */
+}
+
+/* Media Query untuk Responsivitas Tabel di layar kecil */
+@media (max-width: 1200px) { /* Diperlebar threshold dari 900px ke 1200px */
+    table {
+        min-width: unset; /* Hapus min-width tabel di layar sedang/kecil agar bisa mengecil */
+    }
+    /* Styling untuk membuat tabel menjadi kartu di mobile */
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+    thead tr {
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+    tr {
+        border: 1px solid #BDC3C7; /* Border untuk setiap "kartu" baris */
+        margin-bottom: 15px;
+        border-radius: 8px;
+        overflow: hidden;
+        background-color: #ffffff;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        white-space: normal; /* Biarkan teks pecah baris di kartu mobile */
+    }
+    td {
+        border: none; /* Hapus border antar sel di mobile */
+        border-bottom: 1px solid #ECF0F1; /* Tambahkan border bawah antar "baris data" dalam kartu */
+        position: relative;
+        padding-left: 50%; /* Beri ruang untuk label */
+        text-align: right;
+        background-color: transparent;
+        padding: 10px; /* Konsisten dengan desktop */
+    }
+    td:before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        width: 45%;
+        padding-right: 10px;
+        white-space: nowrap;
+        text-align: left;
+        font-weight: bold;
+        color: #2C3E50;
+    }
+    td:last-child {
+        border-bottom: 0; /* Hapus border bawah pada sel terakhir di kartu */
+    }
+    .actions {
+        flex-direction: row;
+        justify-content: flex-end;
+        margin-top: 10px;
+        padding-bottom: 10px;
+        padding-right: 10px;
+        gap: 5px; /* Kurangi gap untuk mobile */
+    }
+    .action-button {
+        padding: 5px 8px; /* Kurangi padding untuk mobile */
+        font-size: 0.8em;
+    }
+    select.status-select {
+        font-size: 0.8em;
+        min-width: 80px;
+    }
+    button.status-update-btn {
+        padding: 5px 8px;
+        font-size: 0.8em;
+    }
+    td.status-cell {
+        min-width: unset;
+    }
+}

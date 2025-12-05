@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <title>Destinasi</title>
+  <link href="styles.css" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <h1>Tentang Wisata Padang</h1>
+    <nav>
+      <a href="index.php">Beranda</a>
+      <a href="destinasi.php">Destinasi</a>
+      <a href="booking.php">Booking Tiket</a>
+      <a href="upload_bukti.php">Bukti Pembayaran</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Kenali Sumatera Barat Lebih Dekat</h2>
+    <p>Website ini dibuat untuk mempromosikan keindahan wisata alam dan budaya di Padang dan sekitarnya.</p>
+    <p>
+      Hubungi kami:
+      <a href="mailto:info@wisatapadang.com">info@wisatapadang.com</a>
+    </p>
+    <section style="margin-top: 40px;">
+      <h3>Lokasi Kami</h3>
+      <iframe src="https://www.google.com/maps/embed?pb=..."
+        width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </section>
+    <section style="margin-top: 40px;">
+      <h3>Hubungi Kami</h3>
+      <form action="#" method="post" class="contact-form">
+        <label for="nama">Nama:</label><br />
+        <input type="text" id="nama" name="nama" required /><br />
+        <label for="email">Email:</label><br />
+        <input type="email" id="email" name="email" required /><br />
+        <label for="pesan">Pesan:</label><br />
+        <textarea id="pesan" name="pesan" rows="4" required></textarea><br />
+        <button type="submit">Kirim</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
